@@ -1,0 +1,8 @@
+for example we are using three js and we write a code of 200 lines for something but if we use react three fiber
+we can do the same thing in 100 line of code and if we use drei then we can do the same thing in just 50 line of code.
+
+canvas is like a full screen in which three js will run.
+
+primitive means trying to show a model.
+
+every frame or part is also known as mesh.
